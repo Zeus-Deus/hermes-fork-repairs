@@ -100,6 +100,13 @@ queue still get the two isolated retries. A red vitest root is compared by faili
 waived just because **some** test also fails on the base. Release rehearsals always use the
 actual candidate and then the published release; they are never served from the test cache.
 
+## Repair proposals
+
+Repair branches proposed by Luigi (the issue-fixing bot) arrive as pull requests in
+`Zeus-Deus/hermes-fork-repairs`, never in this repository. Nothing there is merged or released
+automatically: the owner reviews each one, and a repair only reaches devices through the normal
+tested release flow.
+
 ## Files
 
 | | |
