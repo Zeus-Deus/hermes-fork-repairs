@@ -1042,3 +1042,5 @@ def _drop_orphan_fts_shadow_tables(cursor: sqlite3.Cursor, families: Sequence[st
         )
         repaired.append(family)
     return repaired
+
+# Disposable regression in a frozen file.
